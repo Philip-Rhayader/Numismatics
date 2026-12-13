@@ -1052,20 +1052,11 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
   display: none;
 }
 
-  .safari_theme_color {
-    display: block;
-    position: fixed;
-    z-index: 2147483647;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 6px;
-    background-color: #a4c1d9;  
-    pointer-events: none;
-  }
+.safari_theme_color {
+  display: none;
+}
 
-@media (hover: none) and (pointer: coarse) {
+@supports (-webkit-touch-callout: none) {
   .safari_theme_color {
     display: block;
     position: fixed;
