@@ -61,6 +61,17 @@ body {
   background-color: #fdfdfd;
 }
 
+.safari-top-tint {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background-color: #a4c1d9;
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
 table {
   table-layout: fixed;
   width: 100%;
