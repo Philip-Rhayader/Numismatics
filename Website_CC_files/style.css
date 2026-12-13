@@ -55,30 +55,12 @@ html, body {
   color: #000000;
 }
 html {
-  background-color: #fdfdfd;
+  background-color: #ffffff;
 }
 body {
   background-color: #fdfdfd;
   padding-top: env(safe-area-inset-top);
   padding-bottom: env(safe-area-inset-bottom);
-}
-html::before,
-html::after {
-  content: "";
-  position: fixed;
-  left: 0;
-  right: 0;
-  background-color: #a4c1d9;
-  z-index: 9999;
-  pointer-events: none;
-}
-html::before {
-  top: 0;
-  height: env(safe-area-inset-top);
-}
-html::after {
-  bottom: 0;
-  height: env(safe-area-inset-bottom);
 }
 
 table {
