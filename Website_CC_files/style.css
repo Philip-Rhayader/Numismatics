@@ -1065,7 +1065,7 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     bottom: 0;
     left: 0;
     right: 0;
-    height: 5px;
+    height: 6px;
     background-color: #a4c1d9;  
     pointer-events: none;
   }
