@@ -62,8 +62,8 @@ body {
   padding-top: env(safe-area-inset-top);
   padding-bottom: env(safe-area-inset-bottom);
 }
-body::before,
-body::after {
+html::before,
+html::after {
   content: "";
   position: fixed;
   left: 0;
@@ -72,11 +72,11 @@ body::after {
   z-index: 9999;
   pointer-events: none;
 }
-body::before {
+html::before {
   top: 0;
   height: env(safe-area-inset-top);
 }
-body::after {
+html::after {
   bottom: 0;
   height: env(safe-area-inset-bottom);
 }
