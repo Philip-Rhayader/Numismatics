@@ -52,8 +52,15 @@ html, body {
   /* Added by CC: */
   text-size-adjust: none;
   -webkit-text-size-adjust: none;
-  background-color: #ffffff;
   color: #000000;
+}
+html {
+  background-color: #ffffff;
+}
+body {
+  background-color: #fdfdfd;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
 }
 
 table {
@@ -68,8 +75,8 @@ table {
 }
 td {
   table-layout: fixed;
-  border-color: #000000;
-  border-style: solid;
+  border-color: #b1b1b1; /* #000000; */
+  border-style: solid; /* solid; */
   border-width: 0;  
   word-wrap: break-word;
   padding: 2px 4px;
@@ -144,6 +151,9 @@ td.text {
   */
   font-size: inherit;
   vertical-align: middle;
+}
+td.bg_white {
+  background: #ffffff;
 }
 td.bg_gold {
   background: #d4af37;
@@ -330,7 +340,10 @@ a, a:visited, a:hover, a:active {
   top: 0;
   width: 100%;
   padding: 0;
-  background: #ffffff;
+  background: #fdfdfd; /* #ffffff; */
+}
+.title_page td {
+  padding: 0 4px 2px 4px;
 }
 
 .all_coins {
