@@ -64,17 +64,6 @@ html {
 body {
   background-color: #fdfdfd;
 }
-.safari_theme_color {
-  position: fixed;
-  z-index: 2147483647;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 6px;
-  background-color: #a4c1d9;  
-  pointer-events: none;
-}
 
 table {
   table-layout: fixed;
@@ -1061,6 +1050,25 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
 
 .responsive_break {
   display: none;
+}
+
+.safari_theme_color {
+  display: none;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .safari_theme_color {
+    display: block;
+    position: fixed;
+    z-index: 2147483647;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background-color: #a4c1d9;  
+    pointer-events: none;
+  }
 }
 
 @media only screen and (max-width: 1000px) and (orientation: portrait){
