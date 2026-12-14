@@ -1065,9 +1065,18 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
       top: 0;
       left: 0;
       right: 0;
-      height: calc(max(env(safe-area-inset-top, 0px), 6px));
       background-color: #a4c1d9;  
       pointer-events: none;
+    }
+  }
+  @media (max-aspect-ratio: 9/16) {
+    .safari_theme_color {
+      height: calc(max(env(safe-area-inset-top, 0px), 6px));
+    }
+  }
+  @media (min-aspect-ratio: 16/9) {
+    .safari_theme_color {
+      height: calc(max(env(safe-area-inset-top, 0px), 8px));
     }
   }
 }
