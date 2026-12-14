@@ -1074,11 +1074,11 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
       height: calc(max(env(safe-area-inset-top, 0px), 6px));
     }
   }
-  @media (min-aspect-ratio: 16/9) {
+  /*@media (min-aspect-ratio: 16/9) {
     .safari_theme_color {
       height: calc(max(env(safe-area-inset-top, 0px), 8px));
     }
-  }
+  }*/
 }
 
 @media only screen and (max-width: 1000px) and (orientation: portrait){
