@@ -1063,23 +1063,11 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
       position: fixed;
       z-index: 2147483647;
       top: 0;
-      bottom: 0;
       left: 0;
       right: 0;
+      height: calc(max(env(safe-area-inset-top, 0px), 6px));
       background-color: #a4c1d9;  
       pointer-events: none;
-    }
-  }
-  @media (max-aspect-ratio: 9/16) {
-    .safari_theme_color {
-      height: 6px;
-      width: auto;
-    }
-  }
-  @media (min-aspect-ratio: 16/9) {
-    .safari_theme_color {
-      height: auto;
-      width: 6px;
     }
   }
 }
