@@ -1057,7 +1057,7 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
 }
 
 @supports (-webkit-touch-callout: none) {
-  @media (max-aspect-ratio: 9/16) or (min-aspect-ratio: 16/9) {
+  @media (max-aspect-ratio: 3/5) or (min-aspect-ratio: 5/3) {
     .safari_theme_color {
       display: block;
       position: fixed;
