@@ -1057,18 +1057,24 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
 }
 
 @supports (-webkit-touch-callout: none) {
-  .safari_theme_color {
-    display: block;
-    position: fixed;
-    z-index: 2147483647;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 6px;
-    background-color: #a4c1d9;  
-    pointer-events: none;
+  @media (max-aspect-ratio: 9/16) or (min-aspect-ratio: 16/9) {
+    .safari_theme_color {
+      display: block;
+      position: fixed;
+      z-index: 2147483647;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background-color: #a4c1d9;  
+      pointer-events: none;
+    }
   }
+  @media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
+    .section {
+      scroll-margin-top: 253px;
+    }
 }
 
 @media only screen and (max-width: 1000px) and (orientation: portrait){
