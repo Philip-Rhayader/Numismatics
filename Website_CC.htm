@@ -51696,7 +51696,11 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
     if (!window.matchMedia("(max-width: 1000px)").matches) {
       return;
     }
-    const offset = 173;
+    if (window.matchMedia("(min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2)").matches) {
+      const offset = 178;
+    } else {
+      const offset = 173;
+    }
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener("click", function (e) {
         const id = this.getAttribute("href").substring(1);
