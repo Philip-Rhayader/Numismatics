@@ -1071,10 +1071,6 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
       pointer-events: none;
     }
   }
-  @media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
-    .section {
-      scroll-margin-top: 253px;
-    }
 }
 
 @media only screen and (max-width: 1000px) and (orientation: portrait){
@@ -1229,5 +1225,16 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     --f-thumb-height: 64px;
     --f-thumb-gap: 24px;
     --f-thumb-border-radius: 12px;
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  @media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
+    .title_page img {
+      max-height: 119px !important;
+    }
+    .section {
+      scroll-margin-top: 223px !important;
+    }
   }
 }

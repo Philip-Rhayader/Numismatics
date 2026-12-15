@@ -51797,6 +51797,7 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
         record.classList.add(matches ? 'search_match' : 'search_no_match');
       }
     });
+    window.dispatchEvent(new Event('scroll'));
   }
 </script>
 
@@ -51957,6 +51958,8 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
         const target_link = decodeURIComponent(link.substring(1));
         const target_element = document.getElementById(target_link);
         if (!target_element) return;
+        if (target_element.closest('.record.search_no_match')) return;
+        if (!target_element.getClientRects().length) return;
         const target_element_top = target_element.getBoundingClientRect().top;
         const distance = Math.abs(target_element_top - sticky_header_bottom);
         if (distance < smallest_distance) {
@@ -51965,12 +51968,20 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
           closest_item_index = index;
         }
       });
-      const first_year = years[0];
-      const first_target_link = decodeURIComponent(first_year[1].substring(1));
-      const first_target_element = document.getElementById(first_target_link);
+      const first_visible_year = years.find(([year, link]) => {
+        if (!link) return false;
+        const target_link = decodeURIComponent(link.substring(1));
+        const target_element = document.getElementById(target_link);
+        return target_element && !target_element.closest('.record.search_no_match') && target_element.getClientRects().length > 0;
+      });
+      let first_target_element = null;
+      if (first_visible_year) {
+        const first_target_link = decodeURIComponent(first_visible_year[1].substring(1));
+        first_target_element = document.getElementById(first_target_link);
+      }
       if (first_target_element && first_target_element.getBoundingClientRect().top <= sticky_header_bottom) {
-        active_year_index = 0;
-        set_historical_timeline_cursor(first_year[0]);
+        active_year_index = years.indexOf(first_visible_year);
+        set_historical_timeline_cursor(first_visible_year[0]);
       } else if (closest_year !== null) {
         active_year_index = closest_item_index;
         set_historical_timeline_cursor(closest_year[0]);
