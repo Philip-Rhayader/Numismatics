@@ -1609,7 +1609,7 @@ RCC1 noted 57 obverse dies and 63 reverse dies. The question of the number of co
 
 <script type="text/javascript">
   function scale_page() {
-    if (window.matchMedia("(-webkit-touch-callout: none)").matches) return;
+    if (CSS.supports("-webkit-touch-callout", "none")) return;
     const page = document.getElementById("page_content");
     if (!page) return;
     document.documentElement.style.margin = "0";

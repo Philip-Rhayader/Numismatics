@@ -1613,7 +1613,7 @@ qu'une monnaie fixe aura un effet déflationniste à court terme. Pour d'autres,
 
 <script type="text/javascript">
   function scale_page() {
-    if (window.matchMedia("(-webkit-touch-callout: none)").matches) return;
+    if (CSS.supports("-webkit-touch-callout", "none")) return;
     const page = document.getElementById("page_content");
     if (!page) return;
     document.documentElement.style.margin = "0";
