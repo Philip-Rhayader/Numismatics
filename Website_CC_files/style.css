@@ -1231,10 +1231,10 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
 @supports (-webkit-touch-callout: none) {
   @media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
     .title_page img {
-      max-height: 73px !important;
+      max-height: 119px !important;
     }
     .section {
-      scroll-margin-top: 177px !important;
+      scroll-margin-top: 223px !important;
     }
   }
 }
