@@ -1067,7 +1067,7 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
       left: 0;
       right: 0;
       height: 6px;
-      background-color: #a4c1d9;  
+      background-color: #a4c1d9;
       pointer-events: none;
     }
   }
@@ -1228,13 +1228,11 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
   }
 }
 
-@supports (-webkit-touch-callout: none) {
-  @media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
-    .title_page img {
-      max-height: 119px !important;
-    }
-    .section {
-      scroll-margin-top: 323px !important;
-    }
+@media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
+  .title_page img {
+    max-height: 119px !important;
+  }
+  .section {
+    scroll-margin-top: 323px !important;
   }
 }
