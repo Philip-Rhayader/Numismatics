@@ -245,6 +245,8 @@
 
 <body>
 
+<div id="page_content">
+
 <div class="safari_theme_color"></div>
 
 <div id="preloader">
@@ -52115,5 +52117,28 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
   });
 </script>
 
+<script type="text/javascript">
+  function scale_page() {
+    if (window.matchMedia("(-webkit-touch-callout: none)").matches) return;
+    const page = document.getElementById("page_content");
+    if (!page) return;
+    document.documentElement.style.margin = "0";
+    document.documentElement.style.maxWidth = "none";
+    document.body.style.margin = "0";
+    document.body.style.width = "100%";
+    document.body.style.maxWidth = "none";
+    page.style.width = "1000px";
+    page.style.margin = "0 auto";
+    page.style.zoom = window.innerWidth / 1000;
+  }
+  window.addEventListener("resize", scale_page);
+  window.addEventListener("orientationchange", scale_page);
+  window.addEventListener("load", scale_page);
+  scale_page();
+</script>
+
+</div>
+
 </body>
+
 </html>

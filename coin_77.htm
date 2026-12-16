@@ -23,6 +23,8 @@
 <body onLoad="toggle_table_row('_05.07_titles.period_Table_Row');toggle_table_row('_05.07_titles.ruler_Table_Row');toggle_table_row('_05.07_titles.type_Table_Row');toggle_table_row('_05.07_titles.obverse_Table_Row');toggle_table_row('_05.07_record.obverse_Table_Row');toggle_table_row('_05.07_titles.reverse_Table_Row');toggle_table_row('_05.07_record.reverse_Table_Row');toggle_table_row('_05.07_titles.features_Table_Row');toggle_table_row('_05.07_record.features_Table_Row');toggle_table_row('_05.07_titles.edge_Table_Row');toggle_table_row('_05.07_titles.obvrev_technique_Table_Row');toggle_table_row('_05.07_titles.rarity_material_Table_Row');toggle_table_row('_05.07_titles.year_fineness_Table_Row');toggle_table_row('_05.07_titles.emitent_shape_Table_Row');toggle_table_row('_05.07_titles.country_weight_Table_Row');toggle_table_row('_05.07_titles.value_diameter_Table_Row');toggle_table_row('_05.07_titles.unit_thickness_Table_Row');toggle_table_row('_05.07_titles.mint_mintage_Table_Row');toggle_table_row('_05.07_titles.mintmark_dateemiss_Table_Row');toggle_table_row('_05.07_titles.status_quality_Table_Row');toggle_table_row('_05.07_titles.grade_variety_Table_Row');toggle_table_row('_05.07_titles.references_Table_Row');toggle_table_row('_05.07_titles.varietydesc_Table_Row');toggle_table_row('_05.07_record.varietydesc_Table_Row');toggle_table_row('_05.07_titles.pedigree_Table_Row');toggle_table_row('_05.07_record.pedigree_Table_Row');toggle_table_row('_05.07_titles.note_Table_Row');toggle_table_row('_05.07_record.note_Table_Row');toggle_table_row('_05.07_titles.historical_notes_Table_Row');toggle_table_row('_05.07_record.historical_notes_Table_Row');toggle_table_row_show_only('Reference_Footnotes_Table_Row');toggle_table_row_show_only('Reference_RIC4_3_Table_Row');toggle_table_row_show_only('Reference_RCV3_Table_Row');toggle_table_row_show_only('Reference_RSC4_Table_Row');toggle_table_row_show_only('Reference_Cohen5_Table_Row');toggle_table_row_show_only('Reference_MRK_Table_Row');toggle_table_row_show_only('Reference__Table_Row');toggle_table_row_show_only('Reference__Table_Row')">
 
 
+<div id="page_content">
+
 <div class="safari_theme_color"></div>
 
 <!-- Title page as a sticky header -->
@@ -1595,5 +1597,26 @@
   });
 </script>
 
-</body>
+<script type="text/javascript">
+  function scale_page() {
+    if (window.matchMedia("(-webkit-touch-callout: none)").matches) return;
+    const page = document.getElementById("page_content");
+    if (!page) return;
+    document.documentElement.style.margin = "0";
+    document.documentElement.style.maxWidth = "none";
+    document.body.style.margin = "0";
+    document.body.style.width = "100%";
+    document.body.style.maxWidth = "none";
+    page.style.width = "1000px";
+    page.style.margin = "0 auto";
+    page.style.zoom = window.innerWidth / 1000;
+  }
+  window.addEventListener("resize", scale_page);
+  window.addEventListener("orientationchange", scale_page);
+  window.addEventListener("load", scale_page);
+  scale_page();
+</script>
+
+</div>
+
 </html>
