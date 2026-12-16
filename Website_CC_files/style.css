@@ -1154,20 +1154,6 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     }
   }
   @media (orientation: landscape) {
-    @media (pointer: coarse) {
-      .all_coins {
-        height: 189px;
-      }
-      .single_coin {
-        height: 80px;
-      }
-      .title_page img {
-        max-height: 69px;
-      }
-      .section {
-        scroll-margin-top: 303px;
-      }
-    }
     /* Style for the year menu drop-down */
     .responsive_break {
       display: none;
@@ -1184,6 +1170,23 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     .fancybox--bronze .fancybox__caption,
     .fancybox--rhodium .fancybox__caption {
       width: 50%;
+    }
+  }
+}
+
+@media (orientation: landscape) {
+  @media (pointer: coarse) {
+    .all_coins {
+      height: 389px;
+    }
+    .single_coin {
+      height: 80px;
+    }
+    .title_page img {
+      max-height: 69px;
+    }
+    .section {
+      scroll-margin-top: 303px;
     }
   }
 }
