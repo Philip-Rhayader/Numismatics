@@ -1228,11 +1228,11 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
   }
 }
 
-@media (min-aspect-ratio: 4/3) and (max-aspect-ratio: 3/2) {
+@media (pointer: coarse) {
   .title_page img {
-    max-height: 119px !important;
+    max-height: 219px !important;
   }
   .section {
-    scroll-margin-top: 323px !important;
+    scroll-margin-top: 423px !important;
   }
 }
