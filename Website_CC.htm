@@ -52128,8 +52128,8 @@ function scrollable_img_gallery_toggle_more_less(button, id) {
     document.body.style.width = "100%";
     document.body.style.maxWidth = "none";
     page.style.width = "1000px";
-    page.style.margin = "0 auto";
-    page.style.zoom = window.innerWidth / 1000;
+    page.style.margin = "0 4px";
+    page.style.zoom = document.documentElement.clientWidth / 1008;
   }
   window.addEventListener("resize", scale_page);
   window.addEventListener("orientationchange", scale_page);
