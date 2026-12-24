@@ -1178,10 +1178,16 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
   .all_coins {
     height: 169px;
   }
+  .section {
+    scroll-margin-top: 173px;
+  }
 }
 
 @media only screen and (min-width: 1001px) and (orientation: landscape) and (pointer: coarse) {
   .all_coins {
     height: 202px;
+  }
+  .section {
+    scroll-margin-top: 206px;
   }
 }
