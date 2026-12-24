@@ -1176,6 +1176,6 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
 
 @media (min-width: 1001px) and (orientation: landscape) and (pointer: coarse) {
   .all_coins {
-    height: 202px;
+    height: 192px;
   }
 }
