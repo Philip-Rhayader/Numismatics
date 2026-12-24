@@ -1082,7 +1082,7 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     font-size: 0.65rem;
   }
   .all_coins {
-    height: 159px;
+    height: 157px;
   }
   .single_coin {
     height: 80px;
@@ -1091,7 +1091,7 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
     max-height: 69px;
   }
   .section {
-    scroll-margin-top: 173px;
+    scroll-margin-top: 161px;
   }
   td.historical_timeline .historical_timeline_line_label {
     font-size: 0.65rem;
