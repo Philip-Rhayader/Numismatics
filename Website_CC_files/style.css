@@ -1174,7 +1174,13 @@ td.historical_timeline_axis .historical_timeline_axis_label::before {
   }
 }
 
-@media (min-width: 1001px) and (orientation: landscape) and (pointer: coarse) {
+@media only screen and (min-width: 768px) and (max-width: 1000px) and (orientation: portrait) and (pointer: coarse) {
+  .all_coins {
+    height: 169px;
+  }
+}
+
+@media only screen and (min-width: 1001px) and (orientation: landscape) and (pointer: coarse) {
   .all_coins {
     height: 202px;
   }
