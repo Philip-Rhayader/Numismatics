@@ -15,21 +15,22 @@
 </tr>
 <tr>
 {% if pk.set_private() == 'True' %}
-  <td id="Preamble" colspan="10" class="cell_left bg_rhodium section"><b><span onClick="toggle_table_row('Project_Table_Row', true, 1);toggle_table_row('Inventory_Table_Row', true, 23);toggle_table_row('Summary_Table_Row', true, 1);toggle_show_hide('Preamble_Show_Hide')"><b><span id="Preamble_Show_Hide" class="toggle_show_hide">+</span> Préambule :</b></span></td>
+  <td id="Apropos" colspan="10" class="cell_left bg_rhodium section"><b><span onClick="toggle_table_row('Project_Table_Row', true, 1);toggle_table_row('Inventory_Table_Row', true, 24);toggle_table_row('Twelve_Caesars_Table_Row', true, 25);toggle_table_row('Summary_Table_Row', true, 1);toggle_show_hide('Apropos_Show_Hide')"><b><span id="Apropos_Show_Hide" class="toggle_show_hide">+</span> À propos de cette collection :</b></span></td>
 {% else %}
-  <td id="Preamble" colspan="10" class="cell_left bg_rhodium section"><b><span onClick="toggle_table_row('Project_Table_Row', true, 1);toggle_table_row('Inventory_Table_Row', true, 20);toggle_show_hide('Preamble_Show_Hide')"><b><span id="Preamble_Show_Hide" class="toggle_show_hide">+</span> Préambule :</b></span></td>
+  <td id="Apropos" colspan="10" class="cell_left bg_rhodium section"><b><span onClick="toggle_table_row('Project_Table_Row', true, 1);toggle_table_row('Inventory_Table_Row', true, 21);toggle_table_row('Twelve_Caesars_Table_Row', true, 25);toggle_show_hide('Apropos_Show_Hide')"><b><span id="Apropos_Show_Hide" class="toggle_show_hide">+</span> À propos de cette collection :</b></span></td>
 {% endif %}
 </tr>
 <tr id="Project_Table_Row" style="display: none;" class="show_hide">
-  <td id="Project" colspan="10" class="cell_left title bg_rhodium_50 section"><span onClick="toggle_table_row('Project_Table_Row_1');toggle_show_hide('Project_Show_Hide')"><b><span id="Project_Show_Hide" class="toggle_show_hide">+</span> <b>À propos de cette collection :</b></span></td>
+  <td id="Project" colspan="10" class="cell_left title bg_rhodium_50 section"><span onClick="toggle_table_row('Project_Table_Row_1');toggle_show_hide('Project_Show_Hide')"><b><span id="Project_Show_Hide" class="toggle_show_hide">+</span> <b>Le projet :</b></span></td>
 </tr>
 <tr id="Project_Table_Row_1" style="display: none;" class="show_hide">
     <td colspan="10" class="cell_left text">{% include "files/Project.htm" ignore missing %}</td>
 </tr>
 {% include "files/Collection_Inventory.htm" ignore missing %}
+{% include "files/Twelve_Caesars.htm" ignore missing %}
 {% if pk.set_private() == 'True' %}
 <tr id="Summary_Table_Row" style="display: none;" class="show_hide">
-  <td id="Summary" colspan="10" class="cell_left title bg_rhodium_50 section"><span onClick="toggle_table_row('Summary_Table_Row_1');toggle_show_hide('Summary_Show_Hide')"><b><span id="Summary_Show_Hide" class="toggle_show_hide">+</span> <b>Résumé :</b></span></td>
+  <td id="Summary" colspan="10" class="cell_left title bg_rhodium_50 section"><span onClick="toggle_table_row('Summary_Table_Row_1');toggle_show_hide('Summary_Show_Hide')"><b><span id="Summary_Show_Hide" class="toggle_show_hide">+</span> <b>Résumé :</b></span></td>
 </tr>
 <tr id="Summary_Table_Row_1" style="display: none;" class="show_hide">
   <td colspan="4" class="cell_left text" style="vertical-align: top; white-space: pre-wrap;">{% include "private/Summary.txt" ignore missing %}</td>
